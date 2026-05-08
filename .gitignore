@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Environment variables (if you add them later)
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editors
+.vscode/
+.idea/
+
+# Runtime
+dist/
+build/
+
+# Optional: local Ollama / model artifacts (if you ever store them locally)
+*.gguf
+*.bin
+
+# Temporary files
+*.tmp
+*.temp
+
+# Coverage reports (if you add tests later)
+coverage/
+
+# Parcel / Vite / Webpack cache (just in case)
+.cache/
+.parcel-cache/
+.vite/
+
+# System files
+*.swp
